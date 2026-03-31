@@ -1,0 +1,58 @@
+.deteil .container {
+  margin-bottom: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.deteil .container .men img {
+  width: 80%;
+}
+
+.deteil .container .sen p {
+  width: 400px;
+  margin-bottom: 20px;
+}
+
+.deteil .container .sen h3 {
+  margin-bottom: 20px;
+  font-size: 30px;
+}
+
+.deteil .container .sen .btns {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.deteil .container .sen .btns button {
+  padding: 10px 20px;
+  background-color: #72aec8;
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
+.container .section2 {
+  margin-bottom: 100px;
+}
+
+.container .section2 h1 {
+  margin-bottom: 40px;
+  margin-top: 40px;
+}
+
+.container .section2 .cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.container .section2 .cards .card img {
+  width: 80%;
+}
+
+.container .section2 .cards .card .buk {
+  display: flex;
+  align-items: center;
+  gap: 132px;
+}

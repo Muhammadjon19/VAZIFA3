@@ -1,0 +1,20 @@
+.container .btn .cards .card{
+    display: flex;
+    align-items: center;
+    gap: 200px;
+}
+.container .btn .k{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 30px;
+
+}
+
+.container .btn .k button{
+    padding: 15px 30px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
